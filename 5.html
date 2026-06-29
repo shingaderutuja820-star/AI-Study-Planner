@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>AI Study Planner - About</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f2f8ff;
+}
+
+header{
+    background:#0077cc;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#004c99;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    padding:15px 20px;
+    display:block;
+}
+
+nav ul li a:hover{
+    background:#0077cc;
+}
+
+.container{
+    width:75%;
+    margin:30px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+
+.info{
+    background:#e8f4ff;
+    padding:15px;
+    border-radius:8px;
+    margin-bottom:20px;
+}
+
+h2{
+    color:#0077cc;
+    text-align:center;
+    margin-bottom:20px;
+}
+
+p{
+    font-size:18px;
+    line-height:30px;
+    margin-bottom:20px;
+}
+
+h3{
+    color:#004c99;
+    margin-top:20px;
+}
+
+ul{
+    margin-left:25px;
+    font-size:18px;
+    line-height:35px;
+}
+
+button{
+    display:block;
+    margin:30px auto;
+    padding:12px 30px;
+    background:#0077cc;
+    color:white;
+    border:none;
+    border-radius:5px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#005fa3;
+}
+
+#msg{
+    text-align:center;
+    color:green;
+    font-size:20px;
+    font-weight:bold;
+    margin-top:20px;
+}
+
+footer{
+    background:#004c99;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>AI Study Planner</h1>
+</header>
+
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="2.html">Study Planner</a></li>
+<li><a href="3.html">AI Recommendation</a></li>
+<li><a href="4.html">Progress</a></li>
+<li><a href="5.html">About</a></li>
+</ul>
+</nav>
+
+<div class="container">
+
+<div class="info">
+<p><b>Student Name:</b> Shingade Rutuja Lala</p>
+<p><b>College Name:</b> KBP Polytechnic, Satara</p>
+<p><b>Course Name:</b> AI for Software Development</p>
+</div>
+
+<h2>About AI Study Planner</h2>
+
+<p>
+The AI Study Planner is a web-based project developed using HTML, CSS, and JavaScript. It helps students create personalized study schedules based on their available study time and selected subjects. The project demonstrates how AI-inspired recommendations can improve study habits and time management.
+</p>
+
+<h3>Features</h3>
+
+<ul>
+<li>Personalized Study Plan</li>
+<li>Subject Selection</li>
+<li>AI-Based Recommendations</li>
+<li>Progress Tracking</li>
+<li>Simple and User-Friendly Interface</li>
+<li>Responsive Design</li>
+</ul>
+
+<h3>Technology Used</h3>
+
+<ul>
+<li>HTML</li>
+<li>CSS</li>
+<li>JavaScript</li>
+</ul>
+
+<button onclick="showMessage()">Learn More</button>
+
+<p id="msg"></p>
+
+</div>
+
+<footer>
+<p><b>Student Name:</b> Shingade Rutuja Lala</p>
+<p><b>College Name:</b> KBP Polytechnic, Satara</p>
+<p><b>Course Name:</b> AI for Software Development</p>
+<p><b>Date:</b> 29/06/2026</p>
+<br>
+<p>© 2026 AI Study Planner | Designed for Student Learning</p>
+</footer>
+
+<script>
+function showMessage(){
+    document.getElementById("msg").innerHTML =
+    "Thank you for visiting the AI Study Planner Project!";
+}
+</script>
+
+</body>
+</html>

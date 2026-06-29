@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>AI Study Planner - AI Recommendation</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f2f8ff;
+}
+
+header{
+    background:#0077cc;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#004c99;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    padding:15px 20px;
+    display:block;
+}
+
+nav ul li a:hover{
+    background:#0077cc;
+}
+
+.container{
+    width:75%;
+    margin:30px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+
+.info{
+    background:#e8f4ff;
+    padding:15px;
+    border-radius:8px;
+    margin-bottom:20px;
+}
+
+h2{
+    text-align:center;
+    color:#0077cc;
+    margin-bottom:20px;
+}
+
+p{
+    font-size:18px;
+    margin-bottom:15px;
+}
+
+.plan{
+    background:#f9f9f9;
+    border-left:5px solid #0077cc;
+    padding:20px;
+    margin:20px 0;
+    line-height:35px;
+    font-size:18px;
+}
+
+.message{
+    text-align:center;
+    color:green;
+    font-size:20px;
+    font-weight:bold;
+    margin:20px 0;
+}
+
+button{
+    display:block;
+    margin:auto;
+    padding:12px 30px;
+    background:#0077cc;
+    color:white;
+    border:none;
+    border-radius:5px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#005fa3;
+}
+
+#result{
+    text-align:center;
+    color:green;
+    font-weight:bold;
+    margin-top:20px;
+}
+
+footer{
+    background:#004c99;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>AI Study Planner</h1>
+</header>
+
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="2.html">Study Planner</a></li>
+<li><a href="3.html">AI Recommendation</a></li>
+<li><a href="4.html">Progress</a></li>
+<li><a href="5.html">About</a></li>
+</ul>
+</nav>
+
+<div class="container">
+
+<div class="info">
+<p><b>Student Name:</b> Shingade Rutuja Lala</p>
+<p><b>College Name:</b> KBP Polytechnic, Satara</p>
+<p><b>Course Name:</b> AI for Software Development</p>
+</div>
+
+<h2>Your AI Study Recommendation</h2>
+
+<p>
+Based on your selected subject and available study time, the AI Study Planner recommends the following schedule:
+</p>
+
+<div class="plan">
+📚 <b>30 Minutes</b> – Revise previous topics<br><br>
+
+📖 <b>1 Hour</b> – Learn new concepts<br><br>
+
+✍️ <b>45 Minutes</b> – Practice exercises<br><br>
+
+☕ <b>15 Minutes</b> – Short break<br><br>
+
+📝 <b>30 Minutes</b> – Quick revision and quiz
+</div>
+
+<div class="message">
+"Consistency is the key to success. Study every day and track your progress!"
+</div>
+
+<button onclick="savePlan()">Save Plan</button>
+
+<div id="result"></div>
+
+</div>
+
+<footer>
+Student Name: Shingade Rutuja Lala |
+College Name: KBP Polytechnic, Satara |
+Course: AI for Software Development |
+Date: 29/06/2026
+</footer>
+
+<script>
+function savePlan(){
+    document.getElementById("result").innerHTML =
+    "✅ Your AI Study Plan has been saved successfully!";
+}
+</script>
+
+</body>
+</html>
